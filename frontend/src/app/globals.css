@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Matte Obsidian Theme - Solid Dark & Electric Blue */
+    --background: 240 5.9% 10%;
+    /* Zinc 950 */
+    --foreground: 0 0% 98%;
+    /* Zinc 50 */
+
+    --card: 240 3.7% 15.9%;
+    /* Zinc 900 */
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 3.7% 15.9%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 221.2 83.2% 53.3%;
+    /* Blue 600 */
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 221.2 83.2% 53.3%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer utilities {
+  .matte-card {
+    @apply bg-zinc-900 border border-zinc-800 shadow-none;
+  }
+
+  .matte-input {
+    @apply bg-zinc-950 border-zinc-800 focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-colors placeholder:text-zinc-600;
+  }
+
+  /* No gradients allowed */
+  .text-gradient {
+    @apply text-white;
+  }
+
+  .text-gradient-accent {
+    @apply text-blue-500;
+  }
+
+  .btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-500 font-medium transition-colors active:scale-[0.99];
+  }
+
+  .btn-accent {
+    @apply bg-zinc-800 text-white hover:bg-zinc-700 font-medium transition-colors;
+  }
+}
